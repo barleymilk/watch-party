@@ -3,6 +3,7 @@ import Image from "next/image"
 
 import { SidebarTrigger } from "@/components/ui/sidebar"
 import { SearchInput } from "./search-input"
+import { AuthButton } from "@/modules/auth/ui/components/auth-button"
 
 
 export const HomeNavbar = () => {
@@ -23,6 +24,10 @@ export const HomeNavbar = () => {
                 {/* Search bar */}
                 <div className="flex-1 flex justify-center max-w-[720px] mx-auto">
                     <SearchInput />
+                </div>
+
+                <div className="shrink-0 items-center flex gap-4">
+                    <AuthButton />
                 </div>
             </div>
         </div>
